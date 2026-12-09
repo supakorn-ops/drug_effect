@@ -7,3 +7,4 @@
 | [💊 ยาชุดกำจัดเชื้อ H. pylori](h_pylori_medication_guide.md) | ผลข้างเคียงและวิธีรับประทานยา |
 | [🤢 การจัดการอาการคลื่นไส้](h_pylori_nausea_management.md) | วิธีลดอาการคลื่นไส้ระหว่างกินยา |
 | [🩺 10 อายุรแพทย์ทางเดินอาหาร](gastroenterologists.md) | รูปแพทย์ โรงพยาบาล และตารางออกตรวจ |
+| [🩺 ผลตรวจ CT ](ct_md_ct_whole_abdomen.md) | ผลการตรวจ CT ช่องท้องทั้งหมด (MD CT Whole abdomen) |
